@@ -16,8 +16,8 @@
 | | Ride | Run |
 | --- | --- | --- |
 | Distance | 30108.2 km | 507.3 km |
-| Time | 1145h 11m | 64h 37m |
-| Activities | 1,023 | 216 |
+| Time | 1142h 40m | 64h 37m |
+| Activities | 1,022 | 216 |
 | Elevation Gain | 159.1 km | 3.4 km |
 
 #### 🏆 Personal Records
