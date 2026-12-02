@@ -28,17 +28,17 @@
 ## Intervals.icu
 
 <!-- INTERVALS_ICU:START -->
-**Last 7 days:** 8 activities · 333.3 km · 11h05m · Load 513
+**Last 7 days:** 6 activities · 261.7 km · 9h03m · Load 423
 
 ![Training load last 30 days](assets/intervals-load.svg)
 
 | Date | Activity | Type | Distance | Time | Elevation | Load |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 | MyWhoosh - Sweet Spot 2x20min @90% \| W05 | VirtualRide | 74.0 km | 2h36m | 1090 m | 136 |
 | 2026-11-29 | MyWhoosh - Endurance @65%-60% \| W04 | VirtualRide | 73.2 km | 2h30m | 703 m | 93 |
 | 2026-11-28 | MyWhoosh - Sweet Spot @90% \| 3h \| W04 | VirtualRide | 103.4 km | 3h10m | 900 m | 182 |
 | 2026-11-28 | 室内骑行 | VirtualRide | 11.2 km | 35m | - | 12 |
 | 2026-11-27 | 放松和专注(短) | Workout | - | 5m | - | 0 |
-| 2026-11-26 | 放松和专注(短) | Workout | - | 5m | - | 0 |
 <!-- INTERVALS_ICU:END -->
 
 ## Cycling results
