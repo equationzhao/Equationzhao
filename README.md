@@ -15,10 +15,10 @@
 #### 📊 Lifetime Stats
 | | Ride | Run |
 | --- | --- | --- |
-| Distance | 30182.1 km | 507.3 km |
-| Time | 1145h 16m | 64h 37m |
-| Activities | 1,023 | 216 |
-| Elevation Gain | 160.2 km | 3.4 km |
+| Distance | 30216.1 km | 507.3 km |
+| Time | 1146h 16m | 64h 37m |
+| Activities | 1,024 | 216 |
+| Elevation Gain | 160.4 km | 3.4 km |
 
 #### 🏆 Personal Records
 - 🚴 Longest Ride: 315.3 km
