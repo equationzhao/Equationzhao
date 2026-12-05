@@ -28,17 +28,17 @@
 ## Intervals.icu
 
 <!-- INTERVALS_ICU:START -->
-**Last 7 days:** 8 activities · 459.9 km · 15h09m · Load 715
+**Last 7 days:** 8 activities · 345.6 km · 12h14m · Load 532
 
 ![Training load last 30 days](assets/intervals-load.svg)
 
 | Date | Activity | Type | Distance | Time | Elevation | Load |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 | Afternoon Workout | Workout | 0.3 km | 50m | - | 11 |
 | 2026-12-04 | MyWhoosh - Endurance @67% \| 2h35m \| W05 | VirtualRide | 60.2 km | 2h00m | 959 m | 95 |
 | 2026-12-03 | MyWhoosh - Endurance @67% \| 3h15m \| W05 | VirtualRide | 104.0 km | 3h15m | 937 m | 141 |
 | 2026-12-02 | MyWhoosh - The Seven Gems | VirtualRide | 33.9 km | 1h00m | 188 m | 56 |
 | 2026-12-01 | MyWhoosh - Sweet Spot 2x20min @90% \| W05 | VirtualRide | 74.0 km | 2h36m | 1090 m | 136 |
-| 2026-11-29 | MyWhoosh - Endurance @65%-60% \| W04 | VirtualRide | 73.2 km | 2h30m | 703 m | 93 |
 <!-- INTERVALS_ICU:END -->
 
 ## Cycling results
