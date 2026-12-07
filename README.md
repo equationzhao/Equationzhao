@@ -28,17 +28,17 @@
 ## Intervals.icu
 
 <!-- INTERVALS_ICU:START -->
-**Last 7 days:** 7 activities · 272.4 km · 9h43m · Load 439
+**Last 7 days:** 10 activities · 377.2 km · 13h36m · Load 631
 
 ![Training load last 30 days](assets/intervals-load.svg)
 
 | Date | Activity | Type | Distance | Time | Elevation | Load |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | MyWhoosh - Steady-State Intervals 4x15min @78% \| 1h24m | VirtualRide | 34.0 km | 1h26m | 871 m | 81 |
+| 2026-12-07 | 杨浦区 公路骑行 | Ride | 22.2 km | 1h04m | 56 m | 16 |
+| 2026-12-06 | MyWhoosh - Low Cadence Threshold 4x9min @91-100% 60-70rpm \| 1h43m | VirtualRide | 48.5 km | 1h21m | 73 m | 95 |
 | 2026-12-05 | Afternoon Workout | Workout | 0.3 km | 50m | - | 11 |
 | 2026-12-04 | MyWhoosh - Endurance @67% \| 2h35m \| W05 | VirtualRide | 60.2 km | 2h00m | 959 m | 95 |
-| 2026-12-03 | MyWhoosh - Endurance @67% \| 3h15m \| W05 | VirtualRide | 104.0 km | 3h15m | 937 m | 141 |
-| 2026-12-02 | MyWhoosh - The Seven Gems | VirtualRide | 33.9 km | 1h00m | 188 m | 56 |
-| 2026-12-01 | MyWhoosh - Sweet Spot 2x20min @90% \| W05 | VirtualRide | 74.0 km | 2h36m | 1090 m | 136 |
 <!-- INTERVALS_ICU:END -->
 
 ## Cycling results
