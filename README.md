@@ -28,17 +28,17 @@
 ## Intervals.icu
 
 <!-- INTERVALS_ICU:START -->
-**Last 7 days:** 10 activities · 409.5 km · 14h38m · Load 622
+**Last 7 days:** 11 activities · 429.4 km · 15h08m · Load 658
 
 ![Training load last 30 days](assets/intervals-load.svg)
 
 | Date | Activity | Type | Distance | Time | Elevation | Load |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | MyWhoosh - Push to Extraction (Medium) | VirtualRide | 17.2 km | 30m | 41 m | 22 |
+| 2026-12-09 | MyWhoosh - Push to Extraction (Medium) | VirtualRide | 36.6 km | 1h00m | - | 70 |
 | 2026-12-08 | MyWhoosh - Long Endurance | VirtualRide | 106.3 km | 3h38m | 1035 m | 127 |
 | 2026-12-07 | MyWhoosh - Steady-State Intervals 4x15min @78% \| 1h24m | VirtualRide | 34.0 km | 1h26m | 871 m | 81 |
 | 2026-12-07 | 杨浦区 公路骑行 | Ride | 22.2 km | 1h04m | 56 m | 16 |
-| 2026-12-06 | MyWhoosh - Low Cadence Threshold 4x9min @91-100% 60-70rpm \| 1h43m | VirtualRide | 48.5 km | 1h21m | 73 m | 95 |
-| 2026-12-05 | Afternoon Workout | Workout | 0.3 km | 50m | - | 11 |
 <!-- INTERVALS_ICU:END -->
 
 ## Cycling results
