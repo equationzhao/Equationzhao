@@ -28,17 +28,17 @@
 ## Intervals.icu
 
 <!-- INTERVALS_ICU:START -->
-**Last 7 days:** 11 activities · 429.4 km · 15h08m · Load 658
+**Last 7 days:** 12 activities · 410.1 km · 14h30m · Load 632
 
 ![Training load last 30 days](assets/intervals-load.svg)
 
 | Date | Activity | Type | Distance | Time | Elevation | Load |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | Endurance @67% \| 2h35m \| W06 | VirtualRide | 67.4 km | 2h04m | 470 m | 93 |
+| 2026-12-10 | MyWhoosh - Endurance @67% \| 2h35m \| W06 | VirtualRide | 17.3 km | 32m | 100 m | 22 |
 | 2026-12-09 | MyWhoosh - Push to Extraction (Medium) | VirtualRide | 17.2 km | 30m | 41 m | 22 |
 | 2026-12-09 | MyWhoosh - Push to Extraction (Medium) | VirtualRide | 36.6 km | 1h00m | - | 70 |
 | 2026-12-08 | MyWhoosh - Long Endurance | VirtualRide | 106.3 km | 3h38m | 1035 m | 127 |
-| 2026-12-07 | MyWhoosh - Steady-State Intervals 4x15min @78% \| 1h24m | VirtualRide | 34.0 km | 1h26m | 871 m | 81 |
-| 2026-12-07 | 杨浦区 公路骑行 | Ride | 22.2 km | 1h04m | 56 m | 16 |
 <!-- INTERVALS_ICU:END -->
 
 ## Cycling results
