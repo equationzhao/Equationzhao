@@ -28,17 +28,17 @@
 ## Intervals.icu
 
 <!-- INTERVALS_ICU:START -->
-**Last 7 days:** 7 activities · 469.6 km · 18h30m · Load 629
+**Last 7 days:** 7 activities · 544.6 km · 21h19m · Load 751
 
 ![Training load last 30 days](assets/intervals-load.svg)
 
 | Date | Activity | Type | Distance | Time | Elevation | Load |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | 公路骑行 | Ride | 1.9 km | 6m | 51 m | 1 |
+| 2026-12-18 | 横店-莲都 | Ride | 111.3 km | 4h16m | 924 m | 150 |
 | 2026-12-17 | 诸暨-横店 | Ride | 112.7 km | 4h20m | 1220 m | 169 |
 | 2026-12-15 | 杭州-诸暨 | Ride | 127.7 km | 5h41m | 1577 m | 200 |
 | 2026-12-14 | 上海-杭州 | Ride | 175.5 km | 6h08m | 463 m | 219 |
-| 2026-12-13 | 杨浦区 公路骑行 | Ride | 4.6 km | 15m | 15 m | 2 |
-| 2026-12-12 | 室内骑行 | VirtualRide | 10.8 km | 30m | - | 10 |
 <!-- INTERVALS_ICU:END -->
 
 ## Cycling results
