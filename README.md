@@ -28,7 +28,7 @@
 ## Intervals.icu
 
 <!-- INTERVALS_ICU:START -->
-**Last 7 days:** 7 activities · 756.7 km · 28h06m · Load 988
+**Last 7 days:** 7 activities · 581.2 km · 21h57m · Load 769
 
 ![Training load last 30 days](assets/intervals-load.svg)
 
