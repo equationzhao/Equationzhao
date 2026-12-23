@@ -28,17 +28,17 @@
 ## Intervals.icu
 
 <!-- INTERVALS_ICU:START -->
-**Last 7 days:** 8 activities · 478.0 km · 18h57m · Load 634
+**Last 7 days:** 10 activities · 604.9 km · 22h34m · Load 875
 
 ![Training load last 30 days](assets/intervals-load.svg)
 
 | Date | Activity | Type | Distance | Time | Elevation | Load |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | MyWhoosh - Sweet Spot 3x20min @90-91% \| 1h48m | VirtualRide | 63.8 km | 1h49m | 170 m | 121 |
+| 2026-12-23 | 室内骑行 | VirtualRide | 63.1 km | 1h48m | - | 120 |
 | 2026-12-22 | 室内骑行 | VirtualRide | 24.1 km | 45m | - | 28 |
 | 2026-12-22 | 匹克球 | Pickleball | 0.4 km | 1h55m | - | 37 |
 | 2026-12-20 | 瓯海-苍南 | Ride | 103.1 km | 3h37m | 1145 m | 141 |
-| 2026-12-19 | 莲都-瓯海 | Ride | 124.4 km | 3h55m | 1013 m | 108 |
-| 2026-12-18 | 公路骑行 | Ride | 1.9 km | 6m | 51 m | 1 |
 <!-- INTERVALS_ICU:END -->
 
 ## Cycling results
