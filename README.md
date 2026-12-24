@@ -15,9 +15,9 @@
 #### 📊 Lifetime Stats
 | | Ride | Run |
 | --- | --- | --- |
-| Distance | 31686.8 km | 507.3 km |
-| Time | 1196h 47m | 64h 37m |
-| Activities | 1,049 | 216 |
+| Distance | 31623.7 km | 507.3 km |
+| Time | 1194h 57m | 64h 37m |
+| Activities | 1,048 | 216 |
 | Elevation Gain | 173.6 km | 3.4 km |
 
 #### 🏆 Personal Records
