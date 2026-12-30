@@ -28,17 +28,17 @@
 ## Intervals.icu
 
 <!-- INTERVALS_ICU:START -->
-**Last 7 days:** 7 activities · 378.7 km · 12h50m · Load 579
+**Last 7 days:** 7 activities · 386.1 km · 13h33m · Load 573
 
 ![Training load last 30 days](assets/intervals-load.svg)
 
 | Date | Activity | Type | Distance | Time | Elevation | Load |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-29 | 室内骑行 | VirtualRide | 22.8 km | 45m | - | 17 |
+| 2026-12-30 | 南雁 | Ride | 71.2 km | 2h33m | 827 m | 115 |
+| 2026-12-29 | Evening Ride | VirtualRide | 22.8 km | 45m | - | 17 |
 | 2026-12-28 | Evening Ride | Ride | 86.9 km | 2h44m | 1045 m | 155 |
 | 2026-12-27 | MyWhoosh - Long Endurance @65% \| 3h15m \| W08 | VirtualRide | 86.1 km | 3h16m | 1160 m | 127 |
 | 2026-12-26 | Endurance @65% \| 2h20m \| W08 | Ride | 40.4 km | 1h45m | 670 m | 67 |
-| 2026-12-26 | 跑步机 | VirtualRun | 0.3 km | 5m | - | 1 |
 <!-- INTERVALS_ICU:END -->
 
 ## Cycling results
